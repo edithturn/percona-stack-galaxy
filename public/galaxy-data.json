@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:01:56.258Z",
+  "generatedAt": "2026-12-02T23:27:18.975Z",
   "products": [
     {
       "id": "psmdb",
@@ -194,15 +194,15 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 2: PostgreSQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-2-postgresql-performance/",
+          "date": "2026-12-01T07:22:45.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Percona Operator for PostgreSQL 3.1.0: Transparent Data Encryption, Logical Replicas, and Persistent Logging",
           "url": "https://www.percona.com/blog/percona-operator-for-postgresql-3-1-0-transparent-data-encryption-logical-replicas-persistent-logging/",
           "date": "2026-09-09T16:08:31.000Z",
-          "author": "Slava Sarzhan"
-        },
-        {
-          "title": "Community Docker Images: keeping the operator open without a vendor registry lock-in",
-          "url": "https://www.percona.com/blog/postgresql-community-images-operator/",
-          "date": "2026-06-30T14:09:35.000Z",
           "author": "Slava Sarzhan"
         }
       ]
@@ -278,15 +278,15 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 2: PostgreSQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-2-postgresql-performance/",
+          "date": "2026-12-01T07:22:45.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Percona Operator for PostgreSQL 3.1.0: Transparent Data Encryption, Logical Replicas, and Persistent Logging",
           "url": "https://www.percona.com/blog/percona-operator-for-postgresql-3-1-0-transparent-data-encryption-logical-replicas-persistent-logging/",
           "date": "2026-09-09T16:08:31.000Z",
-          "author": "Slava Sarzhan"
-        },
-        {
-          "title": "Community Docker Images: keeping the operator open without a vendor registry lock-in",
-          "url": "https://www.percona.com/blog/postgresql-community-images-operator/",
-          "date": "2026-06-30T14:09:35.000Z",
           "author": "Slava Sarzhan"
         }
       ]
@@ -363,16 +363,16 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
+          "date": "2026-12-01T07:20:59.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Just Because You Can, Doesn&#8217;t Mean You Should: Re-evaluating Galera Node Weights",
           "url": "https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/",
           "date": "2026-11-13T14:01:47.000Z",
           "author": "Marco Tusa"
-        },
-        {
-          "title": "WooCommerce Analytics with DuckDB",
-          "url": "https://www.percona.com/blog/woocommerce-analytics-with-duckdb/",
-          "date": "2026-11-05T16:31:19.000Z",
-          "author": "Juan Arruti"
         }
       ]
     },
@@ -447,16 +447,16 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
+          "date": "2026-12-01T07:20:59.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Just Because You Can, Doesn&#8217;t Mean You Should: Re-evaluating Galera Node Weights",
           "url": "https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/",
           "date": "2026-11-13T14:01:47.000Z",
           "author": "Marco Tusa"
-        },
-        {
-          "title": "WooCommerce Analytics with DuckDB",
-          "url": "https://www.percona.com/blog/woocommerce-analytics-with-duckdb/",
-          "date": "2026-11-05T16:31:19.000Z",
-          "author": "Juan Arruti"
         }
       ]
     },
@@ -531,16 +531,16 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
+          "date": "2026-12-01T07:20:59.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Just Because You Can, Doesn&#8217;t Mean You Should: Re-evaluating Galera Node Weights",
           "url": "https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/",
           "date": "2026-11-13T14:01:47.000Z",
           "author": "Marco Tusa"
-        },
-        {
-          "title": "WooCommerce Analytics with DuckDB",
-          "url": "https://www.percona.com/blog/woocommerce-analytics-with-duckdb/",
-          "date": "2026-11-05T16:31:19.000Z",
-          "author": "Juan Arruti"
         }
       ]
     },
@@ -615,16 +615,16 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
+          "date": "2026-12-01T07:20:59.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Just Because You Can, Doesn&#8217;t Mean You Should: Re-evaluating Galera Node Weights",
           "url": "https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/",
           "date": "2026-11-13T14:01:47.000Z",
           "author": "Marco Tusa"
-        },
-        {
-          "title": "WooCommerce Analytics with DuckDB",
-          "url": "https://www.percona.com/blog/woocommerce-analytics-with-duckdb/",
-          "date": "2026-11-05T16:31:19.000Z",
-          "author": "Juan Arruti"
         }
       ]
     },
@@ -737,16 +737,16 @@
       },
       "blogPosts": [
         {
+          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
+          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
+          "date": "2026-12-01T07:20:59.000Z",
+          "author": "Bogdan Degtyariov"
+        },
+        {
           "title": "Just Because You Can, Doesn&#8217;t Mean You Should: Re-evaluating Galera Node Weights",
           "url": "https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/",
           "date": "2026-11-13T14:01:47.000Z",
           "author": "Marco Tusa"
-        },
-        {
-          "title": "WooCommerce Analytics with DuckDB",
-          "url": "https://www.percona.com/blog/woocommerce-analytics-with-duckdb/",
-          "date": "2026-11-05T16:31:19.000Z",
-          "author": "Juan Arruti"
         }
       ]
     },
