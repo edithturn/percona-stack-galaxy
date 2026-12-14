@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:07:29.679Z",
+  "generatedAt": "2026-12-14T16:28:03.251Z",
   "products": [
     {
       "id": "psmdb",
@@ -25,16 +25,16 @@
       },
       "blogPosts": [
         {
+          "title": "Atlas Infinite: What It Really Costs",
+          "url": "https://www.percona.com/blog/atlas-infinite-what-it-really-costs/",
+          "date": "2026-12-14T11:09:01.000Z",
+          "author": "Ivan Groenewold"
+        },
+        {
           "title": "So, now you need to upgrade your MongoDB cluster&#8230;",
           "url": "https://www.percona.com/blog/mongodb-upgrade-roadmap/",
           "date": "2026-11-12T19:57:57.000Z",
           "author": "Zelmar Michelini"
-        },
-        {
-          "title": "MongoDB 9.0 vs. 8.0 vs. 8.3: A Quick First Look at Performance",
-          "url": "https://www.percona.com/blog/mongodb-9-0-vs-8-0-vs-8-3-a-quick-first-look-at-performance/",
-          "date": "2026-11-06T10:36:47.000Z",
-          "author": "Ivan Groenewold"
         }
       ]
     },
@@ -109,16 +109,16 @@
       },
       "blogPosts": [
         {
+          "title": "Atlas Infinite: What It Really Costs",
+          "url": "https://www.percona.com/blog/atlas-infinite-what-it-really-costs/",
+          "date": "2026-12-14T11:09:01.000Z",
+          "author": "Ivan Groenewold"
+        },
+        {
           "title": "So, now you need to upgrade your MongoDB cluster&#8230;",
           "url": "https://www.percona.com/blog/mongodb-upgrade-roadmap/",
           "date": "2026-11-12T19:57:57.000Z",
           "author": "Zelmar Michelini"
-        },
-        {
-          "title": "MongoDB 9.0 vs. 8.0 vs. 8.3: A Quick First Look at Performance",
-          "url": "https://www.percona.com/blog/mongodb-9-0-vs-8-0-vs-8-3-a-quick-first-look-at-performance/",
-          "date": "2026-11-06T10:36:47.000Z",
-          "author": "Ivan Groenewold"
         }
       ]
     },
