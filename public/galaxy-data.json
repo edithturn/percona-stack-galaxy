@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:56:20.001Z",
+  "generatedAt": "2026-12-17T07:51:12.046Z",
   "products": [
     {
       "id": "psmdb",
@@ -25,16 +25,16 @@
       },
       "blogPosts": [
         {
+          "title": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More",
+          "url": "https://www.percona.com/blog/percona-operator-for-mongodb-1-24-0-storage-shrinking-vpa-vertical-scaling-clustersync-high-availability/",
+          "date": "2026-12-16T15:11:14.000Z",
+          "author": "Slava Sarzhan"
+        },
+        {
           "title": "Atlas Infinite: What It Really Costs",
           "url": "https://www.percona.com/blog/atlas-infinite-what-it-really-costs/",
           "date": "2026-12-14T11:09:01.000Z",
           "author": "Ivan Groenewold"
-        },
-        {
-          "title": "So, now you need to upgrade your MongoDB cluster&#8230;",
-          "url": "https://www.percona.com/blog/mongodb-upgrade-roadmap/",
-          "date": "2026-11-12T19:57:57.000Z",
-          "author": "Zelmar Michelini"
         }
       ]
     },
@@ -109,16 +109,16 @@
       },
       "blogPosts": [
         {
+          "title": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More",
+          "url": "https://www.percona.com/blog/percona-operator-for-mongodb-1-24-0-storage-shrinking-vpa-vertical-scaling-clustersync-high-availability/",
+          "date": "2026-12-16T15:11:14.000Z",
+          "author": "Slava Sarzhan"
+        },
+        {
           "title": "Atlas Infinite: What It Really Costs",
           "url": "https://www.percona.com/blog/atlas-infinite-what-it-really-costs/",
           "date": "2026-12-14T11:09:01.000Z",
           "author": "Ivan Groenewold"
-        },
-        {
-          "title": "So, now you need to upgrade your MongoDB cluster&#8230;",
-          "url": "https://www.percona.com/blog/mongodb-upgrade-roadmap/",
-          "date": "2026-11-12T19:57:57.000Z",
-          "author": "Zelmar Michelini"
         }
       ]
     },
@@ -363,16 +363,16 @@
       },
       "blogPosts": [
         {
+          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
+          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
+          "date": "2026-12-16T14:23:35.000Z",
+          "author": "Yunus Shaikh"
+        },
+        {
           "title": "Your cloud, our brains: How we built an open source database service from scratch",
           "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
           "date": "2026-12-16T12:48:36.000Z",
           "author": "Lucas Andrade"
-        },
-        {
-          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
-          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
-          "date": "2026-12-01T07:20:59.000Z",
-          "author": "Bogdan Degtyariov"
         }
       ]
     },
@@ -447,16 +447,16 @@
       },
       "blogPosts": [
         {
+          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
+          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
+          "date": "2026-12-16T14:23:35.000Z",
+          "author": "Yunus Shaikh"
+        },
+        {
           "title": "Your cloud, our brains: How we built an open source database service from scratch",
           "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
           "date": "2026-12-16T12:48:36.000Z",
           "author": "Lucas Andrade"
-        },
-        {
-          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
-          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
-          "date": "2026-12-01T07:20:59.000Z",
-          "author": "Bogdan Degtyariov"
         }
       ]
     },
@@ -531,16 +531,16 @@
       },
       "blogPosts": [
         {
+          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
+          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
+          "date": "2026-12-16T14:23:35.000Z",
+          "author": "Yunus Shaikh"
+        },
+        {
           "title": "Your cloud, our brains: How we built an open source database service from scratch",
           "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
           "date": "2026-12-16T12:48:36.000Z",
           "author": "Lucas Andrade"
-        },
-        {
-          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
-          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
-          "date": "2026-12-01T07:20:59.000Z",
-          "author": "Bogdan Degtyariov"
         }
       ]
     },
@@ -615,16 +615,16 @@
       },
       "blogPosts": [
         {
+          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
+          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
+          "date": "2026-12-16T14:23:35.000Z",
+          "author": "Yunus Shaikh"
+        },
+        {
           "title": "Your cloud, our brains: How we built an open source database service from scratch",
           "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
           "date": "2026-12-16T12:48:36.000Z",
           "author": "Lucas Andrade"
-        },
-        {
-          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
-          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
-          "date": "2026-12-01T07:20:59.000Z",
-          "author": "Bogdan Degtyariov"
         }
       ]
     },
@@ -737,16 +737,16 @@
       },
       "blogPosts": [
         {
+          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
+          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
+          "date": "2026-12-16T14:23:35.000Z",
+          "author": "Yunus Shaikh"
+        },
+        {
           "title": "Your cloud, our brains: How we built an open source database service from scratch",
           "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
           "date": "2026-12-16T12:48:36.000Z",
           "author": "Lucas Andrade"
-        },
-        {
-          "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
-          "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
-          "date": "2026-12-01T07:20:59.000Z",
-          "author": "Bogdan Degtyariov"
         }
       ]
     },
