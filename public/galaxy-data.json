@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:51:12.046Z",
+  "generatedAt": "2026-12-18T07:25:55.881Z",
   "products": [
     {
       "id": "psmdb",
@@ -363,16 +363,16 @@
       },
       "blogPosts": [
         {
+          "title": "Introducing Vector Search in Percona Server for MySQL",
+          "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
+          "date": "2026-12-17T09:20:13.000Z",
+          "author": "Dmitry Lenev"
+        },
+        {
           "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
           "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
           "date": "2026-12-16T14:23:35.000Z",
           "author": "Yunus Shaikh"
-        },
-        {
-          "title": "Your cloud, our brains: How we built an open source database service from scratch",
-          "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
-          "date": "2026-12-16T12:48:36.000Z",
-          "author": "Lucas Andrade"
         }
       ]
     },
@@ -447,16 +447,16 @@
       },
       "blogPosts": [
         {
+          "title": "Introducing Vector Search in Percona Server for MySQL",
+          "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
+          "date": "2026-12-17T09:20:13.000Z",
+          "author": "Dmitry Lenev"
+        },
+        {
           "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
           "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
           "date": "2026-12-16T14:23:35.000Z",
           "author": "Yunus Shaikh"
-        },
-        {
-          "title": "Your cloud, our brains: How we built an open source database service from scratch",
-          "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
-          "date": "2026-12-16T12:48:36.000Z",
-          "author": "Lucas Andrade"
         }
       ]
     },
@@ -531,16 +531,16 @@
       },
       "blogPosts": [
         {
+          "title": "Introducing Vector Search in Percona Server for MySQL",
+          "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
+          "date": "2026-12-17T09:20:13.000Z",
+          "author": "Dmitry Lenev"
+        },
+        {
           "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
           "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
           "date": "2026-12-16T14:23:35.000Z",
           "author": "Yunus Shaikh"
-        },
-        {
-          "title": "Your cloud, our brains: How we built an open source database service from scratch",
-          "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
-          "date": "2026-12-16T12:48:36.000Z",
-          "author": "Lucas Andrade"
         }
       ]
     },
@@ -615,16 +615,16 @@
       },
       "blogPosts": [
         {
+          "title": "Introducing Vector Search in Percona Server for MySQL",
+          "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
+          "date": "2026-12-17T09:20:13.000Z",
+          "author": "Dmitry Lenev"
+        },
+        {
           "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
           "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
           "date": "2026-12-16T14:23:35.000Z",
           "author": "Yunus Shaikh"
-        },
-        {
-          "title": "Your cloud, our brains: How we built an open source database service from scratch",
-          "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
-          "date": "2026-12-16T12:48:36.000Z",
-          "author": "Lucas Andrade"
         }
       ]
     },
@@ -700,16 +700,16 @@
       },
       "blogPosts": [
         {
+          "title": "What Happens When PMM Goes Down? Testing PMM High Availability",
+          "url": "https://www.percona.com/blog/what-happens-when-pmm-goes-down-testing-pmm-high-availability/",
+          "date": "2026-12-17T13:43:28.000Z",
+          "author": "Tibor Korocz"
+        },
+        {
           "title": "What&#8217;s New in PSMDB Sandbox: Six Months of Updates",
           "url": "https://www.percona.com/blog/whats-new-in-psmdb-sandbox-six-months-of-updates/",
           "date": "2026-10-30T11:14:05.000Z",
           "author": "Ivan Groenewold"
-        },
-        {
-          "title": "What Is Running on My MongoDB Right Now? Real-Time Analytics in PMM",
-          "url": "https://www.percona.com/blog/what-is-running-on-my-mongodb-right-now-real-time-analytics-in-pmm/",
-          "date": "2026-10-06T12:51:43.000Z",
-          "author": "Tibor Korocz"
         }
       ]
     },
@@ -737,16 +737,16 @@
       },
       "blogPosts": [
         {
+          "title": "Introducing Vector Search in Percona Server for MySQL",
+          "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
+          "date": "2026-12-17T09:20:13.000Z",
+          "author": "Dmitry Lenev"
+        },
+        {
           "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
           "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
           "date": "2026-12-16T14:23:35.000Z",
           "author": "Yunus Shaikh"
-        },
-        {
-          "title": "Your cloud, our brains: How we built an open source database service from scratch",
-          "url": "https://www.percona.com/blog/your-cloud-our-brains-how-we-built-an-open-source-database-service-from-scratch/",
-          "date": "2026-12-16T12:48:36.000Z",
-          "author": "Lucas Andrade"
         }
       ]
     },
