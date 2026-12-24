@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:57:52.135Z",
+  "generatedAt": "2026-12-24T07:58:05.318Z",
   "products": [
     {
       "id": "psmdb",
@@ -363,16 +363,16 @@
       },
       "blogPosts": [
         {
+          "title": "HNSW vector search at 500k: Percona Server 9.7 vs MariaDB, pgvector, MyVector and VillageSQL",
+          "url": "https://www.percona.com/blog/hnsw-vector-search-at-500k-percona-server-9-7-vs-mariadb-pgvector-myvector-and-villagesql/",
+          "date": "2026-12-23T09:22:43.000Z",
+          "author": "Catalin Besleaga"
+        },
+        {
           "title": "Introducing Vector Search in Percona Server for MySQL",
           "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
           "date": "2026-12-17T09:20:13.000Z",
           "author": "Dmitry Lenev"
-        },
-        {
-          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
-          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
-          "date": "2026-12-16T14:23:35.000Z",
-          "author": "Yunus Shaikh"
         }
       ]
     },
@@ -447,16 +447,16 @@
       },
       "blogPosts": [
         {
+          "title": "HNSW vector search at 500k: Percona Server 9.7 vs MariaDB, pgvector, MyVector and VillageSQL",
+          "url": "https://www.percona.com/blog/hnsw-vector-search-at-500k-percona-server-9-7-vs-mariadb-pgvector-myvector-and-villagesql/",
+          "date": "2026-12-23T09:22:43.000Z",
+          "author": "Catalin Besleaga"
+        },
+        {
           "title": "Introducing Vector Search in Percona Server for MySQL",
           "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
           "date": "2026-12-17T09:20:13.000Z",
           "author": "Dmitry Lenev"
-        },
-        {
-          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
-          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
-          "date": "2026-12-16T14:23:35.000Z",
-          "author": "Yunus Shaikh"
         }
       ]
     },
@@ -531,16 +531,16 @@
       },
       "blogPosts": [
         {
+          "title": "HNSW vector search at 500k: Percona Server 9.7 vs MariaDB, pgvector, MyVector and VillageSQL",
+          "url": "https://www.percona.com/blog/hnsw-vector-search-at-500k-percona-server-9-7-vs-mariadb-pgvector-myvector-and-villagesql/",
+          "date": "2026-12-23T09:22:43.000Z",
+          "author": "Catalin Besleaga"
+        },
+        {
           "title": "Introducing Vector Search in Percona Server for MySQL",
           "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
           "date": "2026-12-17T09:20:13.000Z",
           "author": "Dmitry Lenev"
-        },
-        {
-          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
-          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
-          "date": "2026-12-16T14:23:35.000Z",
-          "author": "Yunus Shaikh"
         }
       ]
     },
@@ -615,16 +615,16 @@
       },
       "blogPosts": [
         {
+          "title": "HNSW vector search at 500k: Percona Server 9.7 vs MariaDB, pgvector, MyVector and VillageSQL",
+          "url": "https://www.percona.com/blog/hnsw-vector-search-at-500k-percona-server-9-7-vs-mariadb-pgvector-myvector-and-villagesql/",
+          "date": "2026-12-23T09:22:43.000Z",
+          "author": "Catalin Besleaga"
+        },
+        {
           "title": "Introducing Vector Search in Percona Server for MySQL",
           "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
           "date": "2026-12-17T09:20:13.000Z",
           "author": "Dmitry Lenev"
-        },
-        {
-          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
-          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
-          "date": "2026-12-16T14:23:35.000Z",
-          "author": "Yunus Shaikh"
         }
       ]
     },
@@ -737,16 +737,16 @@
       },
       "blogPosts": [
         {
+          "title": "HNSW vector search at 500k: Percona Server 9.7 vs MariaDB, pgvector, MyVector and VillageSQL",
+          "url": "https://www.percona.com/blog/hnsw-vector-search-at-500k-percona-server-9-7-vs-mariadb-pgvector-myvector-and-villagesql/",
+          "date": "2026-12-23T09:22:43.000Z",
+          "author": "Catalin Besleaga"
+        },
+        {
           "title": "Introducing Vector Search in Percona Server for MySQL",
           "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
           "date": "2026-12-17T09:20:13.000Z",
           "author": "Dmitry Lenev"
-        },
-        {
-          "title": "InnoDB buffer pool populate in Percona Server for MySQL 8.4.11: what it costs at startup",
-          "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
-          "date": "2026-12-16T14:23:35.000Z",
-          "author": "Yunus Shaikh"
         }
       ]
     },
