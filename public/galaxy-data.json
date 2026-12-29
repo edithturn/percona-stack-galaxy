@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:55:59.110Z",
+  "generatedAt": "2026-12-29T08:53:39.726Z",
   "products": [
     {
       "id": "psmdb",
@@ -25,16 +25,16 @@
       },
       "blogPosts": [
         {
+          "title": "Faster Point-in-Time Recovery for Physical Restores in Percona Backup for MongoDB",
+          "url": "https://www.percona.com/blog/mongodb-point-in-time-recovery-native-pitr/",
+          "date": "2026-12-28T12:04:06.000Z",
+          "author": "Ivan Groenewold"
+        },
+        {
           "title": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More",
           "url": "https://www.percona.com/blog/percona-operator-for-mongodb-1-24-0-storage-shrinking-vpa-vertical-scaling-clustersync-high-availability/",
           "date": "2026-12-16T15:11:14.000Z",
           "author": "Slava Sarzhan"
-        },
-        {
-          "title": "Atlas Infinite: What It Really Costs",
-          "url": "https://www.percona.com/blog/atlas-infinite-what-it-really-costs/",
-          "date": "2026-12-14T11:09:01.000Z",
-          "author": "Ivan Groenewold"
         }
       ]
     },
@@ -109,16 +109,16 @@
       },
       "blogPosts": [
         {
+          "title": "Faster Point-in-Time Recovery for Physical Restores in Percona Backup for MongoDB",
+          "url": "https://www.percona.com/blog/mongodb-point-in-time-recovery-native-pitr/",
+          "date": "2026-12-28T12:04:06.000Z",
+          "author": "Ivan Groenewold"
+        },
+        {
           "title": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More",
           "url": "https://www.percona.com/blog/percona-operator-for-mongodb-1-24-0-storage-shrinking-vpa-vertical-scaling-clustersync-high-availability/",
           "date": "2026-12-16T15:11:14.000Z",
           "author": "Slava Sarzhan"
-        },
-        {
-          "title": "Atlas Infinite: What It Really Costs",
-          "url": "https://www.percona.com/blog/atlas-infinite-what-it-really-costs/",
-          "date": "2026-12-14T11:09:01.000Z",
-          "author": "Ivan Groenewold"
         }
       ]
     },
